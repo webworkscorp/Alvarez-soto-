@@ -36,27 +36,6 @@ export default function App() {
         {/* Degradado para fusionar con la sección inferior */}
         <div className="absolute bottom-0 left-0 w-full h-24 md:h-40 bg-gradient-to-t from-white via-white/20 to-transparent pointer-events-none z-0"></div>
 
-        {/* Navegación lateral derecha (Pegada al borde de la pantalla) */}
-        <nav className="absolute top-1/4 right-8 lg:right-12 hidden lg:flex flex-col space-y-4 text-xs tracking-widest text-white/70 font-medium z-20">
-          <a href="#" className="text-white hover:text-white transition">
-            HOME
-          </a>
-          <a href="#" className="hover:text-white transition">
-            PAGES
-          </a>
-          <a href="#" className="hover:text-white transition">
-            PORTFOLIO
-          </a>
-          <a href="#" className="hover:text-white transition">
-            BLOG
-          </a>
-          <a href="#" className="hover:text-white transition">
-            SHOP
-          </a>
-          <a href="#" className="hover:text-white transition">
-            LANDING
-          </a>
-        </nav>
 
         {/* Botones flotantes laterales (Pegados al borde de la pantalla) */}
         <div className="absolute top-1/2 right-0 transform -translate-y-1/2 flex flex-col z-20 shadow-md">
